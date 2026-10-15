@@ -1,4 +1,4 @@
-# Olympique de Marseille (OM)
+# *Olympique de Marseille (OM)*
 
 ## 1. Présentation
 
