@@ -8,7 +8,7 @@
 
 Cette page est un copier coller d'une présentation deja existante sur Wikipedia https://fr.wikipedia.org/wiki/Code_Geass
 
-
+---
 
 
 | table of content | 
