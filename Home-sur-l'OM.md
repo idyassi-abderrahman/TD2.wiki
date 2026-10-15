@@ -1,6 +1,6 @@
 # *Olympique de Marseille (OM)*
 
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/562eb556-186f-41e2-8d5a-e6d573b1a739" />
+<img width="120" height="120" alt="image" src="https://github.com/user-attachments/assets/1d9fc8d6-e9e2-41c5-b3e7-c6aa2c3aa137" />
 
 ## *1. Présentation*
 
