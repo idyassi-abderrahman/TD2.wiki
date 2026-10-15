@@ -1,6 +1,8 @@
 = Code Geass =
+<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/1f745194-9d38-4ca3-aede-3eb452d3d7ec" />
 
-''Cette page reprend et adapte la présentation de [https://fr.wikipedia.org/wiki/Code_Geass l'article Wikipédia consacré à Code Geass].''
+
+''Cette page est baser sur  [https://fr.wikipedia.org/wiki/Code_Geass l'article Wikipédia consacré à Code Geass].''
 
 == Présentation ==
 
