@@ -29,6 +29,23 @@ Trois films récapitulatifs des deux saisons de l'anime, proposant toutefois plu
 
 Un anime intitulé *Code Geass: Rozé of the Recapture*, annoncé en décembre 2020[6], est diffusé en quatre parties entre mai et août 2024[7]. L'anime *Code Geass Hoshi Oi no Aspal *est en production pour le vingtième anniversaire de la série[8].
 
+## ***Personnages principaux***
+Lelouch vi Britannia (ルルーシュ・ヴィ・ブリタニア Rurūshu vui Buritania) est le protagoniste et antihéros de Code Geass: Lelouch of the Rebellion et *Code Geass: Lelouch of the Rebellion R2*, il est âgé de 17 ans (18 dans R2). Après son exil, il utilise l'alias, Lelouch Lamperouge (ルルーシュ · ランペルージ Rurūshu Ranperūji). Il est le fils du 98e empereur de Britannia, Charles zi Britannia et, de ce fait, le neuvième prince du Saint Empire de Britannia. Il est secrètement le chef de l'Ordre des Chevaliers Noirs, sous le pseudonyme de Zéro. Ainsi le masque et l'appellation lui permettent de cacher sa véritable identité aux yeux de tous.
+
+<div align="center">
+
+![lelouch vi britannia](https://static.wikia.nocookie.net/codegeass/images/0/0a/Lelouch_empereur.jpg/revision/latest/scale-to-width-down/290?cb=20150611020318&path-prefix=fr)
+
+</div>
+
+C.C. (à prononcer comme C2 à l'anglaise) est l'un des personnages centraux de l'anime Code Geass car c'est en effet elle qui donne le pouvoir du Geass à Lelouch, et elle est la seule à connaître dès le début la véritable identité de Zéro. En revanche, même si elle est très présente et importante dans l'histoire, nous ne savons que peu de choses à son sujet, notamment son vrai nom qui reste inconnu. C'est une immortelle vieille de plusieurs siècles qui a l'apparence d'une jeune fille de 16 ans.
+
+<div align="center">
+
+![cc](https://static.wikia.nocookie.net/codegeass/images/e/e7/C.C.jpg/revision/latest/scale-to-width-down/290?cb=20150613231323&path-prefix=fr)
+
+</div>
+
 ## ***Histoire*** 
 
 <details>
@@ -42,7 +59,7 @@ Sept ans plus tard, lors d'une altercation entre un groupe de rebelles Eleven et
 
 - [x] ***Saison 2/R2***
 Un an après la Black Rebellion engendrée par l'Ordre des Chevaliers Noirs, la mort de Zero est une évidence dans les esprits. Les Japonais n'ont plus d'espoir de sauver leur patrie mais quelques rares personnes se raccrochent quand même à l'espoir du retour de Zero. La plupart des membres de l'OdCN ont été capturés par l'armée de Britannia et le nouveau Gouverneur de la Zone 11 se nomme Calarès.
-Tout semble être redevenu normal, comme avant l'arrivée de Zero. Mais les choses ne se déroulent pas comme prévu : alors que Britannia recherche C.C., celle-ci se montre en compagnie des derniers membres libres de l'OdCN en prenant d'assaut la Tour de Babel, une tour très populaire pour ses spectacles et casinos. Au cœur de cet assaut se trouve malencontreusement un jeune étudiant : Lelouch Lamperouge. Il évite à tout prix les terroristes et cherche désespérément dans les décombres de la tour son jeune frère Rollo. On découvre finalement que la mémoire de Lelouch avait été modifiée. Avec l'aide de C.C., il recouvre la mémoire et reprend la lutte contre Britannia sous le masque de Zero.
+Tout semble être redevenu normal, comme avant l'arrivée de Zero. Mais les choses ne se déroulent pas comme prévu : alors que Britannia recherche C.C., celle-ci se montre en compagnie des derniers membres libres de l'OdCN en prenant d'assaut la Tour de Babel, une tour très populaire pour ses spectacles et casinos. Au cœur de cet assaut se trouve malencontreusement un jeune étudiant : Lelouch Lamperouge. Il évite à tout prix les terroristes et cherche désespérément dans les décombres de la tour son jeune frère Rollo. On découvre finalement que la mémoire de Lelouch avait été modifiée. Avec l'aide de C.C., il recouvre la mémoire et reprend la lutte contre Britannia sous le masque de Zero. 
 
 </details>
 
