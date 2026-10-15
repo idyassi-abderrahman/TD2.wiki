@@ -1,5 +1,7 @@
 # *Olympique de Marseille (OM)*
 
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/562eb556-186f-41e2-8d5a-e6d573b1a739" />
+
 ## *1. Présentation*
 
 L'**Olympique de Marseille**, souvent appelé **OM**, est un club de football français basé à Marseille. C'est l'un des clubs les plus connus du football français.
@@ -84,7 +86,6 @@ La victoire en Ligue des champions en 1993 reste un moment historique pour le cl
 
 Aujourd'hui, l'OM continue de rassembler de nombreux supporters qui espèrent voir leur équipe remporter de nouveaux trophées.
 
-![alt text](logo-om.pnglogo-om.png)
 
 ## *9. Sources*
 
