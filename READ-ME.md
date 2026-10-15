@@ -16,9 +16,7 @@
 [Où regarder code geass](https://www.crunchyroll.com/series/GY2P9ED0Y/code-geass)
 
 </div>
----------------
-----------------
----------------
+
 
 ## Présentation
 
