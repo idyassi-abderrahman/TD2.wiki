@@ -32,7 +32,7 @@ Un anime intitulé *Code Geass: Rozé of the Recapture*, annoncé en décembre 2
 ## ***Histoire*** 
 
 <details>
-<summary> ***⚠️ Attention — spoiler***</summary>
+<summary> ⚠️ Attention — spoiler</summary>
 
 - [x]  ***Saison 1***
 Le 10 août 2010 du calendrier impérial (soit en 1955 du calendrier grégorien), le Saint-Empire de Britannia écrase les forces japonaises et conquiert le pays en moins d'un mois grâce à leur nouveaux mechas nommés Knightmare. Dans la défaite, le Japon perd son indépendance et est renommé Zone 11. Les Japonais quant à eux perdent tous leurs droits et leur identité nationale, et sont renommés Eleven. Ils sont déplacés dans des ghettos, cédant ainsi la majeure partie du territoire aux colons britanniques. Pourtant, des mouvements rebelles naissent et les nationalistes japonais continuent la lutte pour l'indépendance.
