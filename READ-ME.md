@@ -1,6 +1,14 @@
-![Bannière Code Geass](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.IB1S2agHLS3GBTKmcbY-SgHaEK%3Fpid%3DApi&f=1&ipt=300216e5d6901a3dd56da4de6a7048af21982c498b15db11254b8fdbb9f35889&ipo=images)
+<div align="center">
+
+![Bannière Code Geass](https://external-content.duckduckgo.com/iu/?u=http%3A%2F%2Fwww.anime-heart.fr%2Fimg%2Funivers%2Fliste%2Fcg.jpg&f=1&nofb=1&ipt=c68dc7cb524784835a71ac587fa2a785b4fceb8fb9530b567355f07fd1495fe0&ipo=images)
+
+</div>
 
 # ***Code geass***
+
+Cette page est un copier coller d'une présentation deja existante sur Wikipedia https://fr.wikipedia.org/wiki/Code_Geass
+
+
 
 
 | table of content | 
@@ -30,6 +38,7 @@ Il existe aussi plusieurs adaptations en manga par Kadokawa Shoten, chacune cent
 Trois films récapitulatifs des deux saisons de l'anime, proposant toutefois plusieurs changements de la trame originale de la série, sont sortis en 2017 et 2018. Un nouveau film, intitulé *Code Geass: Lelouch of the Re;surrection*, est sorti le 9 février 2019 et poursuit le scénario des films récapitulatifs des saisons R1 et R2.
 
 Un anime intitulé *Code Geass: Rozé of the Recapture*, annoncé en décembre 2020[6], est diffusé en quatre parties entre mai et août 2024[7]. L'anime *Code Geass Hoshi Oi no Aspal *est en production pour le vingtième anniversaire de la série[8].
+
 
 ## ***Personnages principaux***
 
