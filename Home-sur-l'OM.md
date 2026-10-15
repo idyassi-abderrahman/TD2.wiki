@@ -1,7 +1,8 @@
-# *Olympique de Marseille (OM)*
+*Olympique de Marseille (OM)*
 
 <img width="120" height="120" alt="image" src="https://github.com/user-attachments/assets/1d9fc8d6-e9e2-41c5-b3e7-c6aa2c3aa137" /> <img width="120" height="120" alt="image" src="https://github.com/user-attachments/assets/34ee7d07-d38f-480b-92cb-24caae152ceb" />
 
+« Droit au but » — la devise de l'Olympique de Marseille.
 
 ## *1. Présentation*
 
