@@ -14,6 +14,8 @@ Cette page est un copier coller d'une présentation deja existante sur Wikipedia
 | table of content | 
 | :--:|
 | [Présentation](#Présentation)    |
+| [Bande-annonce](#Bande-annonce)    |
+| [Personnages-principaux](#Personnages-principaux  )      |
 | [Histoire](#Histoire  )      |
 | [Saison 1](#Histoire)         |
 | [Saison 2/R2](#Histoire)      |
@@ -39,8 +41,12 @@ Trois films récapitulatifs des deux saisons de l'anime, proposant toutefois plu
 
 Un anime intitulé *Code Geass: Rozé of the Recapture*, annoncé en décembre 2020[6], est diffusé en quatre parties entre mai et août 2024[7]. L'anime *Code Geass Hoshi Oi no Aspal *est en production pour le vingtième anniversaire de la série[8].
 
+## ***Bande-Annonce***
+[![Bande-annonce](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.bing.com%2Fth%2Fid%2FOVP.yAVxjF2ewBqHltvCeQpT3QHgFo%3Fw%3D652%26h%3D373%26c%3D4%26rs%3D1%26pid%3D6.1&f=1&nofb=1)](https://www.youtube.com/watch?v=O9Rdqm_74C0)
 
-## ***Personnages principaux***
+**cliquez sur l'image**
+
+## ***Personnages-principaux***
 
 Lelouch vi Britannia (ルルーシュ・ヴィ・ブリタニア Rurūshu vui Buritania) est le protagoniste et antihéros de Code Geass: Lelouch of the Rebellion et *Code Geass: Lelouch of the Rebellion R2*, il est âgé de 17 ans (18 dans R2). Après son exil, il utilise l'alias, Lelouch Lamperouge (ルルーシュ · ランペルージ Rurūshu Ranperūji). Il est le fils du 98e empereur de Britannia, Charles zi Britannia et, de ce fait, le neuvième prince du Saint Empire de Britannia. Il est secrètement le chef de l'Ordre des Chevaliers Noirs, sous le pseudonyme de Zéro. Ainsi le masque et l'appellation lui permettent de cacher sa véritable identité aux yeux de tous.
 
