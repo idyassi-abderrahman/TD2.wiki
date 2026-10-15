@@ -30,6 +30,7 @@ Trois films récapitulatifs des deux saisons de l'anime, proposant toutefois plu
 Un anime intitulé *Code Geass: Rozé of the Recapture*, annoncé en décembre 2020[6], est diffusé en quatre parties entre mai et août 2024[7]. L'anime *Code Geass Hoshi Oi no Aspal *est en production pour le vingtième anniversaire de la série[8].
 
 ## ***Personnages principaux***
+
 Lelouch vi Britannia (ルルーシュ・ヴィ・ブリタニア Rurūshu vui Buritania) est le protagoniste et antihéros de Code Geass: Lelouch of the Rebellion et *Code Geass: Lelouch of the Rebellion R2*, il est âgé de 17 ans (18 dans R2). Après son exil, il utilise l'alias, Lelouch Lamperouge (ルルーシュ · ランペルージ Rurūshu Ranperūji). Il est le fils du 98e empereur de Britannia, Charles zi Britannia et, de ce fait, le neuvième prince du Saint Empire de Britannia. Il est secrètement le chef de l'Ordre des Chevaliers Noirs, sous le pseudonyme de Zéro. Ainsi le masque et l'appellation lui permettent de cacher sa véritable identité aux yeux de tous.
 
 <div align="center">
@@ -38,6 +39,8 @@ Lelouch vi Britannia (ルルーシュ・ヴィ・ブリタニア Rurūshu vui Bu
 
 </div>
 
+---
+
 C.C. (à prononcer comme C2 à l'anglaise) est l'un des personnages centraux de l'anime Code Geass car c'est en effet elle qui donne le pouvoir du Geass à Lelouch, et elle est la seule à connaître dès le début la véritable identité de Zéro. En revanche, même si elle est très présente et importante dans l'histoire, nous ne savons que peu de choses à son sujet, notamment son vrai nom qui reste inconnu. C'est une immortelle vieille de plusieurs siècles qui a l'apparence d'une jeune fille de 16 ans.
 
 <div align="center">
@@ -45,6 +48,30 @@ C.C. (à prononcer comme C2 à l'anglaise) est l'un des personnages centraux de 
 ![cc](https://static.wikia.nocookie.net/codegeass/images/e/e7/C.C.jpg/revision/latest/scale-to-width-down/290?cb=20150613231323&path-prefix=fr)
 
 </div>
+
+---
+
+Suzaku Kururugi (枢木 スザク Kururugi Suzaku), 17 ans (18 dans R2), est le deutéragoniste de l'anime Code Geass. Il est le meilleur ami puis l'ennemi de Lelouch vi Britannia. Dans la saison 2, il rejoint les rangs des Knights of the Round grâce à la capture de Zéro à la fin de la première saison. Son Knightmare est le Lancelot.
+
+<div align="center">
+
+![suzaku](https://static.wikia.nocookie.net/codegeass/images/b/b5/Suzaku_Kururugi.jpg/revision/latest/scale-to-width-down/290?cb=20150611011849&path-prefix=fr)
+
+</div>
+
+---
+
+Zero (ゼロ, Zero) est une identité publique masquée, originalement créée et assumée par l'ancien prince Britannien exilé, Lelouch vi Britannia. Selon ce dernier, l'homme qui est derrière le masque importe peu car il est le reflet d'une idéologie, un symbole d'espoir comme lorsque Suzaku devient lui-même Zéro à la fin de l'anime en éliminant l'empereur.
+
+<div align="center">
+
+![zéro](https://static.wikia.nocookie.net/codegeass/images/f/ff/Lelouch93.jpg/revision/latest/scale-to-width-down/220?cb=20150627001652&path-prefix=fr)
+
+</div>
+
+---
+
+
 
 ## ***Histoire*** 
 
