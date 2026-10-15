@@ -34,7 +34,7 @@ Quelques titres importants de l'OM :
 - **Coupe de France :** plusieurs victoires
 - **Coupe de la Ligue :** plusieurs victoires
 
-Le titre européen de 1993 est particulièrement important pour les supporters. Le club a aussi connu plusieurs bonnes périodes en championnat et dans les compétitions européennes.
+`Le titre européen de 1993 est particulièrement important pour les supporters. Le club a aussi connu plusieurs bonnes périodes en championnat et dans les compétitions européennes.`
 
 ## *4. Le stade Vélodrome*
 
