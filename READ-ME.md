@@ -1,19 +1,26 @@
 # ***Code geass***
+
+
+| table of content | 
+| :--:|
+| [Présentation](#Présentation)    |
+| [Histoire](#Histoire  )      |
+| [Saison 1](#Histoire)         |
+| [Saison 2/R2](#Histoire)      |
+
+
+<div align="center">
+
 ![lelouch](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.ZiHYCXH3P2ZKF76lt-zfRgHaLH%3Fpid%3DApi&f=1&ipt=1d07fe5699a16d888ce19598ba8dc7bd9d7707f75afbaaeedfdd961c78d9f23b&ipo=images)
 
 [Où regarder code geass](https://www.crunchyroll.com/series/GY2P9ED0Y/code-geass)
+
+</div>
 ---------------
 ----------------
 ---------------
-| table of content | 
-| ---------------  |
-| Code geass       |
-| ---------------- |
-| présentation     |
-| histoire         |
-| ---------------  |
-| saison 1         |
-| saison 2/R2      |
+
+## Présentation
 
 *Code Geass: Lelouch of the Rebellion* (コードギアス 反逆のルルーシュ, Kōdo Giasu Hangyaku no Rurūshu?) est une série d'animation japonaise créée par Sunrise. La réalisation est dirigée par Gorō Taniguchi et le scénario est de Ichirō Ōkouchi (tous deux ont déjà travaillé sur Planetes, un autre anime de Sunrise). Le character design est le fruit de la collaboration entre le studio CLAMP, qui dessina les esquisses des protagonistes, et de Takahiro Kimura, responsable de la finalisation de ces designs et créateur de ceux des autres personnages. 
 
