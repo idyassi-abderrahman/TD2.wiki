@@ -84,6 +84,8 @@ La victoire en Ligue des champions en 1993 reste un moment historique pour le cl
 
 Aujourd'hui, l'OM continue de rassembler de nombreux supporters qui espèrent voir leur équipe remporter de nouveaux trophées.
 
+![alt text](logo-om.pnglogo-om.png)
+
 ## *9. Sources*
 
 - [[Wikipédia : Olympique de Marseille](https://fr.wikipedia.org/wiki/Olympique_de_Marseille)](https://fr.wikipedia.org/wiki/Olympique_de_Marseille)
