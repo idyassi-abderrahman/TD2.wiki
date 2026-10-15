@@ -71,6 +71,13 @@ Zero (ゼロ, Zero) est une identité publique masquée, originalement créée e
 
 ---
 
+Kallen Kōzuki (紅月カレン Kōzuki Karen) est un personnage principal en vedette de l'anime Code Geass. Elle est officiellement connue comme Kallen Stadtfeld (紅月カレン Stadtfeld Kallen), et va à l'école sous ce nom de couverture, mais préfère son nom japonais de jeune fille de sa mère lors de ses activités révolutionnaires. Kallen est la première personne à avoir parlé à Zero et, l'une des plus anciens membres de  l'ordre des chevaliers noirs. Kallen est la Capitaine de la garde rapprochée de Zéro.
+
+<div align="center">
+
+![kallen](https://codegeass.fandom.com/fr/wiki/Fichier:Kallen_pleurant_apr%C3%A8s_avoir_appris_la_v%C3%A9rit%C3%A9.png)
+
+</div>
 
 
 ## ***Histoire*** 
