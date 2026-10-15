@@ -75,7 +75,7 @@ Kallen Kōzuki (紅月カレン Kōzuki Karen) est un personnage principal en ve
 
 <div align="center">
 
-![kallen](https://codegeass.fandom.com/fr/wiki/Fichier:Kallen_pleurant_apr%C3%A8s_avoir_appris_la_v%C3%A9rit%C3%A9.png)
+![kallen](https://static.wikia.nocookie.net/codegeass/images/e/e5/Kallen_Kozuki.jpg/revision/latest/scale-to-width-down/270?cb=20150612174018&path-prefix=fr)
 
 </div>
 
